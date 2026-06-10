@@ -1,0 +1,149 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+body{
+    background:#f4f4f4;
+}
+
+header{
+    background:#333;
+    color:white;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:15px 40px;
+}
+
+.logo{
+    font-size:24px;
+    font-weight:bold;
+}
+
+nav{
+    display:flex;
+    align-items:center;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    margin-left:20px;
+}
+
+.dropdown{
+    position:relative;
+    margin-left:20px;
+}
+
+.dropbtn{
+    background:none;
+    border:none;
+    color:white;
+    cursor:pointer;
+    font-size:16px;
+}
+
+.dropdown-content{
+    display:none;
+    position:absolute;
+    background:white;
+    min-width:180px;
+    top:30px;
+}
+
+.dropdown-content a{
+    display:block;
+    color:black;
+    padding:10px;
+    text-decoration:none;
+}
+
+.dropdown-content a:hover{
+    background:#ddd;
+}
+
+.dropdown:hover .dropdown-content{
+    display:block;
+}
+
+.hero{
+    text-align:center;
+    padding:100px 20px;
+    background:#e8ecff;
+}
+
+.hero h1{
+    font-size:50px;
+    margin-bottom:20px;
+}
+
+.hero p{
+    margin-bottom:20px;
+}
+
+.hero button{
+    padding:12px 25px;
+    border:none;
+    background:blue;
+    color:white;
+    cursor:pointer;
+}
+
+.hero button:hover{
+    background:darkblue;
+}
+
+.features{
+    display:flex;
+    justify-content:center;
+    gap:20px;
+    padding:50px;
+    flex-wrap:wrap;
+}
+
+.card{
+    background:white;
+    width:220px;
+    padding:25px;
+    text-align:center;
+    box-shadow:0 0 10px rgba(0,0,0,0.1);
+    border-radius:8px;
+}
+
+.card:hover{
+    transform:translateY(-5px);
+    transition:0.3s;
+}
+
+footer{
+    background:#333;
+    color:white;
+    text-align:center;
+    padding:20px;
+}
+
+@media(max-width:768px){
+
+    header{
+        flex-direction:column;
+    }
+
+    nav{
+        margin-top:10px;
+        flex-wrap:wrap;
+        justify-content:center;
+    }
+
+    .hero h1{
+        font-size:35px;
+    }
+
+    .features{
+        flex-direction:column;
+        align-items:center;
+    }
+}
